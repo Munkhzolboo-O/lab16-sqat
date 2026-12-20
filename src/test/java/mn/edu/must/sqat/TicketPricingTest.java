@@ -112,6 +112,8 @@ class TicketPricingTest {
         "18, false, 11, 8500",
         "18, true, 9, 12000",
         "18, true, 10, 10200",
+        "6, true, 10, 5100",
+        "65, true, 10, 4080",
         "5, true, 10, 0"
     })
     void finalPriceAtBoundaries(int age, boolean weekend,
